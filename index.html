@@ -205,94 +205,111 @@
 </section>
 
 <section class="gallery section" id="gallery">
-
   <div class="section-heading">
     <p class="eyebrow">DESIGN INSPIRATION</p>
     <h2>Work & <em>Design Gallery</em></h2>
-    <p>Explore our fabrication design references.</p>
+    <p>Browse our available design references by category.</p>
   </div>
-
+  <div class="gallery-filters" role="group" aria-label="Filter gallery">
+    <button class="active" data-filter="all">All Designs</button>
+    <button data-filter="gate">Main Gates</button>
+    <button data-filter="railing">Railings</button>
+    <button data-filter="grill">Grills</button>
+    <button data-filter="door">Doors</button>
+    <button data-filter="shutter">Shutters</button>
+    <button data-filter="fabrication">Fabrication</button>
+  </div>
   <div class="gallery-grid">
 
-    <figure class="gallery-item tall">
-      <img src="assets/gallery-01.jpg" alt="Steel security gate" loading="lazy">
-      <figcaption>
-        <b>Security Gates</b>
-        <span>Strong entrance designs</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="gate">
+      <button class="gallery-zoom" type="button" aria-label="View Gate Designs" data-full="assets/gallery-01.jpg">
+        <img src="assets/gallery-01.jpg" alt="Gate Designs design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Gate Designs</b><span>Main Gates</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-02.jpg" alt="Rolling shutter" loading="lazy">
-      <figcaption>
-        <b>Rolling Shutters</b>
-        <span>Shop and property shutters</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="shutter">
+      <button class="gallery-zoom" type="button" aria-label="View Rolling Shutters" data-full="assets/gallery-02.jpg">
+        <img src="assets/gallery-02.jpg" alt="Rolling Shutters design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Rolling Shutters</b><span>Shutters</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/img-004.png" alt="Maharaja style gate" loading="lazy">
-      <figcaption>
-        <b>Maharaja Gates</b>
-        <span>Traditional decorative designs</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="fabrication">
+      <button class="gallery-zoom" type="button" aria-label="View Steel Fabrication" data-full="assets/gallery-03.jpg">
+        <img src="assets/gallery-03.jpg" alt="Steel Fabrication design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Steel Fabrication</b><span>Fabrication</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-04.jpg" alt="Steel door" loading="lazy">
-      <figcaption>
-        <b>Designer Doors</b>
-        <span>Custom door designs</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="door">
+      <button class="gallery-zoom" type="button" aria-label="View Designer Doors" data-full="assets/gallery-04.jpg">
+        <img src="assets/gallery-04.jpg" alt="Designer Doors design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Designer Doors</b><span>Doors</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-05.jpg" alt="Fancy main gate" loading="lazy">
-      <figcaption>
-        <b>Custom Main Gates</b>
-        <span>Made to match your entrance</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="gate">
+      <button class="gallery-zoom" type="button" aria-label="View Fancy Main Gates" data-full="assets/gallery-05.jpg">
+        <img src="assets/gallery-05.jpg" alt="Fancy Main Gates design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Fancy Main Gates</b><span>Main Gates</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-06.jpg" alt="Decorative gate" loading="lazy">
-      <figcaption>
-        <b>Decorative Fabrication</b>
-        <span>Detailed patterns and finishes</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="gate">
+      <button class="gallery-zoom" type="button" aria-label="View Decorative Gates" data-full="assets/gallery-06.jpg">
+        <img src="assets/gallery-06.jpg" alt="Decorative Gates design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Decorative Gates</b><span>Main Gates</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-07.jpg" alt="Staircase railing" loading="lazy">
-      <figcaption>
-        <b>Staircase Railings</b>
-        <span>Modern railing designs</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="railing">
+      <button class="gallery-zoom" type="button" aria-label="View Staircase Railings" data-full="assets/gallery-07.jpg">
+        <img src="assets/gallery-07.jpg" alt="Staircase Railings design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Staircase Railings</b><span>Railings</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/gallery-08.jpg" alt="Window grill" loading="lazy">
-      <figcaption>
-        <b>Window Grills</b>
-        <span>Modern and classic patterns</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="grill">
+      <button class="gallery-zoom" type="button" aria-label="View Window Grills" data-full="assets/gallery-08.jpg">
+        <img src="assets/gallery-08.jpg" alt="Window Grills design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Window Grills</b><span>Grills</span></figcaption>
     </figure>
 
-    <figure class="gallery-item">
-      <img src="assets/img-006.png" alt="Modern steel railing" loading="lazy">
-      <figcaption>
-        <b>Modern Railings</b>
-        <span>Elegant steel designs</span>
-      </figcaption>
+    <figure class="gallery-item" data-category="gate">
+      <button class="gallery-zoom" type="button" aria-label="View Maharaja Collection" data-full="assets/img-004.png">
+        <img src="assets/img-004.png" alt="Maharaja Collection design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Maharaja Collection</b><span>Main Gates</span></figcaption>
     </figure>
 
+    <figure class="gallery-item" data-category="railing">
+      <button class="gallery-zoom" type="button" aria-label="View Modern Steel Railing" data-full="assets/img-006.png">
+        <img src="assets/img-006.png" alt="Modern Steel Railing design inspiration" loading="lazy">
+        <span class="gallery-open">View photo ↗</span>
+      </button>
+      <figcaption><b>Modern Steel Railing</b><span>Railings</span></figcaption>
+    </figure>
   </div>
-
-  <p class="gallery-note">
-    Photos are design references from the supplied brochure.
-  </p>
-
+  <p class="gallery-note">These are design references from the existing website assets, not a claim that every design is our completed project.</p>
 </section>
+<div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true">
+  <button class="lightbox-close" type="button" aria-label="Close photo">×</button>
+  <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+  <img src="" alt="Expanded gallery photo">
+  <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
+  <p class="lightbox-count"></p>
+</div>
 
 <section class="process section">
 
@@ -426,6 +443,54 @@
       document.querySelector('.nav').classList.remove('open');
     });
   });
+  document.querySelectorAll('.gallery-filters button').forEach(function(button) {
+    button.addEventListener('click', function() {
+      document.querySelectorAll('.gallery-filters button').forEach(function(item) { item.classList.remove('active'); });
+      button.classList.add('active');
+      document.querySelectorAll('.gallery-item').forEach(function(card) {
+        card.hidden = button.dataset.filter !== 'all' && card.dataset.category !== button.dataset.filter;
+      });
+    });
+  });
+
+  (function() {
+    const box = document.getElementById('galleryLightbox');
+    if (!box) return;
+    const image = box.querySelector('img');
+    const count = box.querySelector('.lightbox-count');
+    let current = 0;
+    function items() { return Array.from(document.querySelectorAll('.gallery-item:not([hidden]) .gallery-zoom')); }
+    function show(index) {
+      const list = items();
+      if (!list.length) return;
+      current = (index + list.length) % list.length;
+      image.src = list[current].dataset.full;
+      image.alt = list[current].querySelector('img').alt;
+      count.textContent = (current + 1) + ' / ' + list.length;
+      box.classList.add('open');
+      box.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      box.classList.remove('open');
+      box.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.querySelectorAll('.gallery-zoom').forEach(function(button) {
+      button.addEventListener('click', function() { show(items().indexOf(button)); });
+    });
+    box.querySelector('.lightbox-close').addEventListener('click', close);
+    box.querySelector('.lightbox-prev').addEventListener('click', function() { show(current - 1); });
+    box.querySelector('.lightbox-next').addEventListener('click', function() { show(current + 1); });
+    box.addEventListener('click', function(event) { if (event.target === box) close(); });
+    document.addEventListener('keydown', function(event) {
+      if (!box.classList.contains('open')) return;
+      if (event.key === 'Escape') close();
+      if (event.key === 'ArrowLeft') show(current - 1);
+      if (event.key === 'ArrowRight') show(current + 1);
+    });
+  })();
+
 </script>
 
 </body>
